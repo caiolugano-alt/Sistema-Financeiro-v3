@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sistema Financeiro v3.0.0</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Sistema Financeiro</h1>
+<p id="mesAtual"></p>
+
+<span>Versão 3.0.0</span>
+
+<button id="btnSair">Sair</button>
+
+</header>
+
+<main>
+
+<section class="cards">
+
+<div class="card">
+<h3>Entradas</h3>
+<p id="totalEntradas">R$ 0,00</p>
+</div>
+
+<div class="card">
+<h3>Saídas</h3>
+<p id="totalSaidas">R$ 0,00</p>
+</div>
+
+<div class="card">
+<h3>Saldo</h3>
+<p id="saldoAtual">R$ 0,00</p>
+</div>
+
+</section>
+
+<section class="cadastro">
+
+<h2>Novo Lançamento</h2>
+
+<form id="formFinanceiro">
+
+<input
+type="date"
+id="data"
+required>
+
+<select id="tipo" required>
+<option value="">Selecione o Tipo</option>
+<option value="Entrada">Entrada</option>
+<option value="Saída">Saída</option>
+</select>
+
+<select id="categoria" required>
+
+<option value="">Selecione</option>
+
+<option>Aluguel</option>
+<option>Água</option>
+<option>Internet</option>
+<option>Internet móvel</option>
+<option>Netflix</option>
+<option>Shopee</option>
+<option>Bradesco</option>
+<option>Empréstimo CLT</option>
+<option>Transporte</option>
+<option>Outros</option>
+
+</select>
+
+<input
+type="text"
+id="descricao"
+placeholder="Descrição"
+required>
+
+<input
+type="number"
+id="valor"
+step="0.01"
+placeholder="Valor"
+required>
+
+<select id="situacao">
+
+<option>Pago</option>
+
+<option>Pendente</option>
+
+</select>
+
+<button type="submit">
+
+Salvar
+
+</button>
+
+</form>
+
+</section>
+
+<section>
+
+<h2>Lançamentos</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Data</th>
+<th>Tipo</th>
+<th>Categoria</th>
+<th>Descrição</th>
+<th>Valor</th>
+<th>Situação</th>
+<th>Ações</th>
+
+</tr>
+
+</thead>
+
+<tbody id="tabelaLancamentos">
+
+</tbody>
+
+</table>
+
+</section>
+
+<section>
+
+<h2>Relatórios</h2>
+
+<select id="filtroMes">
+
+<option value="">Mês</option>
+
+</select>
+
+<select id="filtroAno">
+
+<option value="">Ano</option>
+
+</select>
+
+<button id="btnRelatorio">
+
+Gerar Relatório
+
+</button>
+
+<button id="btnPDF">
+
+Gerar PDF
+
+</button>
+
+<div id="areaImpressao">
+
+<h1>Sistema Financeiro</h1>
+<h2>Relatório Financeiro</h2>
+
+<div id="resultadoRelatorio"></div>
+
+</div>
+
+</section>
+
+</main>
+
+<script type="module" src="css/js/auth.js"></script>
+<script type="module" src="css/js/app.js"></script>
+
+</body>
+
+</html>
