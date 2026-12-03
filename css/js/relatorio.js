@@ -11,7 +11,7 @@ filtroAno.innerHTML = "";
 
 const anoAtual = new Date().getFullYear();
 
-for (let ano = anoAtual - 5; ano <= anoAtual + 5; ano++) {
+for (let ano = 2025; ano <= anoAtual + 64; ano++) {
 const option = document.createElement("option");
 option.value = ano;
 option.textContent = ano;
@@ -104,7 +104,7 @@ html += `
 
 <p>Emitido em ${new Date().toLocaleString("pt-BR")}</p>
 
-<p>Sistema Financeiro v3.0.0</p>
+<p>Sistema Financeiro v3.1.0</p>
 `;
 
 resultado.innerHTML = html;

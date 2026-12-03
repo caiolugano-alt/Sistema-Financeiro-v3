@@ -1,5 +1,5 @@
 // ===============================
-// Sistema Financeiro v3.0.0
+// Sistema Financeiro v3.1.0
 // financeiro.js
 // ===============================
 

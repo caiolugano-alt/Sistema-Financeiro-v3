@@ -23,7 +23,7 @@ gerarPDF
 // Inicialização do sistema
 document.addEventListener("DOMContentLoaded", async () => {
 
-console.log("Sistema Financeiro v3.0.0 iniciado.");
+console.log("Sistema Financeiro v3.1.0 iniciado.");
 
 // Carrega o mês atual
 carregarMesAtual();
