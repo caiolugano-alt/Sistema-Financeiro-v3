@@ -11,7 +11,7 @@ filtroAno.innerHTML = "";
 
 const anoAtual = new Date().getFullYear();
 
-for (let ano = 2025; ano <= anoAtual + 64; ano++) {
+for (let ano = 2025; ano <= anoAtual + 64; ano++) { 
 const option = document.createElement("option");
 option.value = ano;
 option.textContent = ano;
